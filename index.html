@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For My Husband ❤️</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ❤️ RANDOM HEARTS BACKGROUND -->
+  <div class="hearts" aria-hidden="true">
+    <!-- 50 hearts -->
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+    <span>💖</span><span>💗</span><span>💕</span><span>💞</span><span>💘</span>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- INTRO PAGE -->
+  <div class="card pop" id="introPage">
+    <h1 class="title">Hey Love… ❤️</h1>
+    <p class="sub">I made something special for you 💌</p>
+    <button class="primary" id="startBtn">Open Surprise ✨</button>
+  </div>
+
+  <!-- QUESTION PAGE -->
+  <div class="card hidden pop" id="questionPage">
+    <h1 class="name-font">hiteesh,</h1>
+    <h2>will you be my Valentine? 💖</h2>
+    <p class="sub">Choose wisely 😌</p>
+
+    <div class="buttons">
+      <button class="primary" id="yesBtn">YES</button>
+      <button class="secondary" id="noBtn">NO</button>
+    </div>
+
+    <p class="tiny">The “No” button has feelings 😭</p>
+  </div>
+
+  <!-- YES PAGE -->
+  <div class="card hidden pop" id="yesPage">
+    <h1 class="title">💖 YAY!!! 💖</h1>
+    <p class="sub">Best decision ever 😘</p>
+
+    <img class="hug-img" src="hug.png" alt="Cute couple hugging">
+
+    <div class="love-note">
+      <p>
+        You make my world brighter every day.<br>
+        I choose you — always. ♾️❤️
+      </p>
+    </div>
+
+    <button class="primary" id="againBtn">Replay Confetti 🎉</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
